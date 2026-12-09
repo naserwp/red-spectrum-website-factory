@@ -16,7 +16,9 @@ export async function supervise({start,signal,wait=ms=>new Promise(r=>setTimeout
    log({event:'supervisor_started',pid:child.pid,at:new Date(now()).toISOString()});
    if(signal.aborted)halt();
   });
-  if(signal.aborted||outcome.code===0)return 0;
+  // The supervised worker is a poller. Even a zero exit is unexpected unless
+  // the supervisor itself requested shutdown.
+  if(signal.aborted)return 0;
   while(crashes.length&&now()-crashes[0]>600000)crashes.shift();
   crashes.push(now());
   if(crashes.length>maxRestarts){log({event:'supervisor_restart_limit',at:new Date(now()).toISOString()});return 1;}

@@ -6,8 +6,14 @@ import path from 'node:path';
 import {supervise} from './build-worker/supervisor.mjs';
 import {launch,stop} from './build-worker/runtime.mjs';
 
-let starts=0;const delays=[],events=[];
-assert.equal(await supervise({signal:new AbortController().signal,start:()=>launch(process.execPath,['-e',`process.exit(${++starts<3?7:0})`],{stdio:'ignore'}),wait:async ms=>delays.push(ms),log:e=>events.push(e)}),0);
+let starts=0;const delays=[];
+const shutdown=new AbortController();
+assert.equal(await supervise({
+ signal:shutdown.signal,
+ start:()=>launch(process.execPath,['-e',++starts===1?'process.exit(7)':'process.exit(0)'],{stdio:'ignore'}),
+ wait:async ms=>delays.push(ms),
+ log:event=>{if(event.event==='supervisor_started'&&starts===3)shutdown.abort();},
+}),0);
 assert.equal(starts,3);assert.deepEqual(delays,[1000,2000]);
 starts=0;
 assert.equal(await supervise({signal:new AbortController().signal,start:()=>{starts++;return launch(process.execPath,['-e','process.exit(9)'],{stdio:'ignore'});},wait:async()=>{},log:()=>{}}),1);
