@@ -14,6 +14,7 @@ import { umgService, validUmgRoute } from '@/lib/customers/umg-services';
 import { broomLocation, broomSeo } from '@/lib/customers/broom-seo';
 import { BroomWebsite } from '@/components/customers/broom-website';
 import { broomSlug, validBroomRoute } from '@/lib/customers/broom-content';
+import { realSpielPreviewAsset } from "@/lib/customers/real-spiel-preview-origin";
 
 async function umgPreviewAllowed() {
   const h = await headers();
@@ -85,15 +86,21 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
   const production = domain?.slug === site.slug;
   const canonical = production ? `https://${domain.canonicalHost}${segments?.length ? `/${segments.join("/")}` : ""}` : `https://preview.redspectrum.ai/${site.slug}${segments?.length ? `/${segments.join("/")}` : ""}`;
   if ((!customerPages.includes(page) && !vitalityRoute && !faq) || ((segments?.length ?? 0) > 1 && !vitalityRoute)) return {};
+  const favicon = site.slug === "real-spiel-cleaning-company"
+    ? realSpielPreviewAsset(site.branding.faviconPath)
+    : site.branding.faviconPath;
+  const image = site.slug === "real-spiel-cleaning-company"
+    ? realSpielPreviewAsset(site.images.hero.src)
+    : site.images.hero.src;
   return {
     metadataBase: new URL(production ? `https://${domain.canonicalHost}` : "https://preview.redspectrum.ai"),
     title: { absolute: page === "home" ? site.seo.title : `${faq ? 'Frequently asked questions' : site.pages[page]?.headline ?? (segments?.[0] === "blog" && segments[1] ? getArticle(segments[1])?.title : page.replaceAll("-", " "))} | ${site.business.name}` },
     description: site.seo.description,
     alternates: { canonical },
-    icons: site.branding.faviconPath ? { icon: site.branding.faviconPath, shortcut: site.branding.faviconPath } : undefined,
+    icons: favicon ? { icon: favicon, shortcut: favicon } : undefined,
     robots: production ? { index: true, follow: true } : { index: false, follow: false },
-    openGraph: { title: site.seo.title, description: site.seo.description, url: canonical, type: "website", siteName: site.business.name, images: [{ url: site.images.hero.src, alt: site.images.hero.alt }] },
-    twitter: { card: "summary_large_image", title: site.seo.title, description: site.seo.description, images: [site.images.hero.src] },
+    openGraph: { title: site.seo.title, description: site.seo.description, url: canonical, type: "website", siteName: site.business.name, images: [{ url: image, alt: site.images.hero.alt }] },
+    twitter: { card: "summary_large_image", title: site.seo.title, description: site.seo.description, images: [image] },
   };
 }
 
