@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "alspan-cinco",
+  "status": "review",
+  "templateId": "ledger",
+  "business": {
+    "name": "ALSPAN-CINCO LLC",
+    "industry": "Residential real estate investment and property management",
+    "tagline": "Thoughtful Real Estate. Lasting Possibilities.",
+    "summary": "Acquiring one-to-four-family-unit residential rental properties for management."
+  },
+  "contact": {
+    "phone": {
+      "value": "",
+      "status": "missing"
+    },
+    "email": {
+      "value": "",
+      "status": "missing"
+    },
+    "address": {
+      "value": "",
+      "status": "missing"
+    },
+    "serviceAreas": {
+      "value": "",
+      "status": "missing"
+    }
+  },
+  "services": [
+    {
+      "name": "Residential rental property acquisition",
+      "description": "Stated focus on one-to-four-family-unit residential rental properties.",
+      "status": "verified",
+      "source": "https://alspan-cinco.com/"
+    },
+    {
+      "name": "Rental property management",
+      "description": "Management forms part of the stated acquisition purpose; third-party service scope requires confirmation.",
+      "status": "verified",
+      "source": "https://alspan-cinco.com/"
+    }
+  ],
+  "pages": {
+    "home": {
+      "eyebrow": "Residential real estate",
+      "headline": "Thoughtful Real Estate. Lasting Possibilities.",
+      "intro": "Explore ALSPAN-CINCO LLC’s approach to residential real estate investment and property management.",
+      "ctaLabel": "Explore properties"
+    },
+    "services": {
+      "headline": "Look closely. Think long term.",
+      "intro": "Residential rental acquisition and management."
+    },
+    "about": {
+      "headline": "A considered perspective on residential real estate.",
+      "paragraphs": [
+        "ALSPAN-CINCO LLC states its purpose as acquiring one-to-four-family-unit rental properties for management."
+      ]
+    },
+    "contact": {
+      "headline": "Every possibility starts with a conversation.",
+      "intro": "Internal test inquiries only during review."
+    },
+    "privacy": {
+      "headline": "Privacy notice — draft for review",
+      "body": [
+        "Inquiries are stored in PostgreSQL and internal test notifications use SendGrid. Myndy loads only after user choice. Owner approval and retention confirmation remain required."
+      ]
+    }
+  },
+  "branding": {
+    "primary": "#101F30",
+    "secondary": "#35424D",
+    "accent": "#BCA277",
+    "surface": "#F7F4EC",
+    "logoPath": "/customers/alspan-cinco/brand/primary.svg",
+    "faviconPath": "/customers/alspan-cinco/brand/monogram.svg"
+  },
+  "images": {
+    "hero": {
+      "src": "/customers/alspan-cinco/images/image-14.webp",
+      "alt": "A single-story house with a dark garage door and palm trees at dusk (editorial photograph)",
+      "width": 1800,
+      "height": 1208,
+      "source": "https://unsplash.com/photos/house-with-garage-and-palm-trees-g6LLnC-rn0E",
+      "downloadUrl": "https://images.unsplash.com/photo-1786550860403-4a58f184643e?auto=format&fit=crop&w=1800&q=85",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "acquired": "2026-10-16",
+      "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+      "category": "Exteriors"
+    },
+    "gallery": [
+      {
+        "src": "/customers/alspan-cinco/images/image-01.webp",
+        "alt": "A modern house with a garage and lit doorway under a colorful evening sky (editorial photograph)",
+        "width": 1800,
+        "height": 1201,
+        "source": "https://unsplash.com/photos/modern-house-with-garage-at-dusk-XbwHrt87mQ0",
+        "downloadUrl": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-02.webp",
+        "alt": "a house with a tree in the front yard (editorial photograph)",
+        "width": 1800,
+        "height": 1200,
+        "source": "https://unsplash.com/photos/a-house-with-a-tree-in-the-front-yard--45_-1tND3k",
+        "downloadUrl": "https://images.unsplash.com/photo-1668911494481-1643ee3e1235?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-03.webp",
+        "alt": "A large white farmhouse with a wrap-around porch (editorial photograph)",
+        "width": 1800,
+        "height": 1027,
+        "source": "https://unsplash.com/photos/a-large-white-farmhouse-with-a-wrap-around-porch-pGH1-iHveX0",
+        "downloadUrl": "https://images.unsplash.com/photo-1761013320045-d29e4f10bcbc?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-04.webp",
+        "alt": "A blue house with a white porch and red chimney (editorial photograph)",
+        "width": 1800,
+        "height": 1662,
+        "source": "https://unsplash.com/photos/a-blue-house-with-a-white-porch-and-red-chimney-JxGZFKPx5n0",
+        "downloadUrl": "https://images.unsplash.com/photo-1780080019323-20a5fb128906?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-05.webp",
+        "alt": "A large house seen through lush green trees (editorial photograph)",
+        "width": 1800,
+        "height": 2700,
+        "source": "https://unsplash.com/photos/a-large-house-seen-through-lush-green-trees-ikao4rDtKl8",
+        "downloadUrl": "https://images.unsplash.com/photo-1777388718408-3d59e40724c8?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-06.webp",
+        "alt": "A quiet suburban street lined with houses, palm trees, and manicured lawns (editorial photograph)",
+        "width": 1800,
+        "height": 1192,
+        "source": "https://unsplash.com/photos/suburban-street-with-houses-and-palms-4T4AcGJvARQ",
+        "downloadUrl": "https://images.unsplash.com/photo-1555636222-cae831e670b3?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-07.webp",
+        "alt": "A large house with manicured bushes and red flowers (editorial photograph)",
+        "width": 1800,
+        "height": 1200,
+        "source": "https://unsplash.com/photos/a-large-house-with-manicured-bushes-and-red-flowers-RykkS_DVhPQ",
+        "downloadUrl": "https://images.unsplash.com/photo-1777428762767-e3a797da389a?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-08.webp",
+        "alt": "A row of modern townhouses with black balconies and a street lamp (editorial photograph)",
+        "width": 1800,
+        "height": 2697,
+        "source": "https://unsplash.com/photos/modern-townhouses-with-black-balconies-02OqSFLsdJ4",
+        "downloadUrl": "https://images.unsplash.com/photo-1787788185263-caeb1585dd1c?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-09.webp",
+        "alt": "A modern grey house with a green lawn and trees (editorial photograph)",
+        "width": 1800,
+        "height": 1192,
+        "source": "https://unsplash.com/photos/a-modern-grey-house-with-a-green-lawn-and-trees-1XRV7Z4lhGo",
+        "downloadUrl": "https://images.unsplash.com/photo-1781797221329-c3d083ab6d99?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-10.webp",
+        "alt": "Modern two-story house with a dark garage door (editorial photograph)",
+        "width": 1800,
+        "height": 1200,
+        "source": "https://unsplash.com/photos/modern-two-story-house-with-a-dark-garage-door-HckCpdBDeDk",
+        "downloadUrl": "https://images.unsplash.com/photo-1777106322601-578dc9213ace?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-11.webp",
+        "alt": "Gray house with multiple windows surrounded by green trees (editorial photograph)",
+        "width": 1800,
+        "height": 1201,
+        "source": "https://unsplash.com/photos/gray-house-with-multiple-windows-surrounded-by-green-trees-PQomej2fz4s",
+        "downloadUrl": "https://images.unsplash.com/photo-1784932328904-858813ec31c4?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      },
+      {
+        "src": "/customers/alspan-cinco/images/image-12.webp",
+        "alt": "white and brown concrete building (editorial photograph)",
+        "width": 1800,
+        "height": 1012,
+        "source": "https://unsplash.com/photos/white-and-brown-concrete-building-C22bEIZmInk",
+        "downloadUrl": "https://images.unsplash.com/photo-1611272267060-82338bad4112?auto=format&fit=crop&w=1800&q=85",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "acquired": "2026-10-16",
+        "usage": "Illustrative residential photography, not ALSPAN-CINCO inventory",
+        "category": "Exteriors"
+      }
+    ]
+  },
+  "seo": {
+    "title": "ALSPAN-CINCO LLC | Residential Real Estate",
+    "description": "Explore ALSPAN-CINCO LLC’s approach to residential real estate investment and property management."
+  },
+  "schema": {
+    "type": "Organization",
+    "description": "Residential rental property acquisition and management."
+  },
+  "form": {
+    "provider": "sendgrid",
+    "mode": "live",
+    "recipientConfirmed": true,
+    "testPassed": true
+  },
+  "myndy": {
+    "agentName": "Alspan Cinco Property Assistant",
+    "greeting": "Hello. I can help you understand ALSPAN-CINCO’s residential property focus.",
+    "avatarBrief": "Proposed AC architectural monogram.",
+    "knowledgeContextPath": "customers/alspan-cinco/myndy/knowledge-base.json",
+    "embed": {
+      "enabled": true,
+      "agentId": "agent_1792096291_-VoURnRmnE9UpY0ePFcqzQ",
+      "scriptUrl": "https://widget.myndy.ai/myndy-convai-widget.es.js"
+    }
+  }
+}

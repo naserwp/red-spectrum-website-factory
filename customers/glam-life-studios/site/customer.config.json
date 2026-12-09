@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0",
+  "slug": "glam-life-studios",
+  "status": "review",
+  "templateId": "stillwater",
+  "business": {
+    "name": "Glam Life Studios LLC",
+    "industry": "Salon suites and commercial workspace rentals",
+    "tagline": "Your business. Your vision. Your space.",
+    "summary": "Salon suites, office spaces, and commercial rental options for independent contractors and service-based businesses in East Memphis, Tennessee."
+  },
+  "contact": {
+    "phone": {
+      "value": "(251) 228-9128",
+      "status": "verified",
+      "source": "https://www.facebook.com/people/Glam-Life-Studios/61552114746554/"
+    },
+    "email": {
+      "value": "contact@glamlifestudios.co",
+      "status": "verified",
+      "source": "Customer brief supplied by user, 2026-11-14"
+    },
+    "address": {
+      "value": "2725 S. Mendenhall Road, Suite 24, Memphis, Tennessee",
+      "status": "verified",
+      "source": "https://www.facebook.com/people/Glam-Life-Studios/61552114746554/"
+    },
+    "serviceAreas": {
+      "value": "East Memphis, Tennessee",
+      "status": "verified",
+      "source": "https://www.facebook.com/people/Glam-Life-Studios/61552114746554/"
+    }
+  },
+  "services": [
+    {
+      "name": "Salon suites",
+      "description": "Professional salon suite rental options for independent beauty businesses.",
+      "status": "verified",
+      "source": "https://www.facebook.com/people/Glam-Life-Studios/61552114746554/"
+    },
+    {
+      "name": "Office spaces",
+      "description": "Commercial office spaces for independent contractors and service-based businesses.",
+      "status": "verified",
+      "source": "User-supplied business overview, 2026-11-14"
+    },
+    {
+      "name": "Commercial spaces",
+      "description": "Storefront and business workspace rental options; availability and suitability confirmed directly.",
+      "status": "verified",
+      "source": "User-supplied business overview, 2026-11-14"
+    }
+  ],
+  "pages": {
+    "home": {
+      "eyebrow": "Independent spirit. East Memphis roots.",
+      "headline": "Big dreams. Your own beautiful space.",
+      "intro": "Salon suites, office spaces, and commercial rentals for professionals ready to build something of their own.",
+      "ctaLabel": "Request a tour"
+    },
+    "services": {
+      "headline": "Salon suites, office & commercial spaces",
+      "intro": "Explore a professional home for your independent business in East Memphis."
+    },
+    "about": {
+      "headline": "Your own brand. Your own kind of success.",
+      "paragraphs": [
+        "Glam Life Studios is an independent contractor-based salon suite located in East Memphis, Tennessee. Commercial rental options give independent professionals a place to operate their own brands."
+      ]
+    },
+    "contact": {
+      "headline": "Request a tour & connect",
+      "intro": "Contact Nicole Nunn to discuss space options, current availability, and a tour."
+    },
+    "privacy": {
+      "headline": "Privacy",
+      "body": [
+        "Submitted inquiries are stored by the website lead system and emailed to Glam Life Studios for follow-up. Hosting, database, and email providers process these details. Contact contact@glamlifestudios.co with privacy questions."
+      ]
+    }
+  },
+  "branding": {
+    "primary": "#510853",
+    "secondary": "#2A202A",
+    "accent": "#B88AAB",
+    "surface": "#FAF7F2",
+    "logoPath": "/customers/glam-life-studios/brand/logo-purple.png",
+    "faviconPath": "/customers/glam-life-studios/brand/favicon-logo.png"
+  },
+  "images": {
+    "hero": {
+      "src": "/customers/glam-life-studios/images/glam-community.jpg",
+      "alt": "Glam Life Studios official brand photograph featuring five women",
+      "width": 960,
+      "height": 809
+    },
+    "gallery": [
+      {
+        "src": "/customers/glam-life-studios/images/braided-style.jpg",
+        "alt": "Braided ponytail shared on the studio Facebook page",
+        "width": 590,
+        "height": 575
+      },
+      {
+        "src": "/customers/glam-life-studios/images/updo-style.jpg",
+        "alt": "Braided updo shared on the studio Facebook page",
+        "width": 443,
+        "height": 590
+      }
+    ]
+  },
+  "seo": {
+    "title": "Glam Life Studios | Salon Suites & Office Space in Memphis",
+    "description": "Make room for your business at Glam Life Studios. Explore salon suites, office spaces and commercial rentals in East Memphis. Contact Nicole to request a tour."
+  },
+  "schema": {
+    "type": "LocalBusiness",
+    "description": "Salon suites, office spaces and commercial rental options for independent professionals in East Memphis."
+  },
+  "form": {
+    "provider": "sendgrid",
+    "mode": "live",
+    "recipientConfirmed": true,
+    "testPassed": true
+  },
+  "myndy": {
+    "agentName": "Glam Life Studios Guide",
+    "greeting": "Contact Nicole to discuss your space needs.",
+    "avatarBrief": "Purple studio monogram; integration not requested.",
+    "knowledgeContextPath": "customers/glam-life-studios/myndy/knowledge-base.json",
+    "embed": {
+      "enabled": false,
+      "agentId": "",
+      "scriptUrl": ""
+    }
+  }
+}
